@@ -1,0 +1,24 @@
+// Add this to settings.json in BOTH VS Code and the Antigravity IDE.
+// It lets the chord keys reach VS Code while the terminal has focus,
+// instead of being swallowed by the shell.
+{
+    "terminal.integrated.commandsToSkipShell": [
+        "runCommands",
+        "claude-vscode.newConversation",
+        "chatgpt.newChat",
+        "antigravity.startNewConversation",
+        "antigravity.insertTerminalOutput",
+        "antigravity.insertTerminalSnippet",
+        "antigravity.sendTerminalToSidePanel",
+        "antigravity.searchConversations",
+        "antigravity.dynamic.conversation.selectPrevious",
+        "antigravity.dynamic.conversation.selectNext",
+        "claude-vscode.sideBar.history",
+        "claude-vscode.previousSession",
+        "claude-vscode.nextSession",
+        "chatgpt.openCommandMenu",
+        "chatgpt.newCodexPanel",
+        "claude-vscode.reviewSessionChanges",
+        "claude-vscode.addCellToChat"
+    ]
+}

@@ -1,0 +1,1146 @@
+// Generated keymap. Same file is used by VS Code and the Antigravity IDE.
+[
+    // Your own shortcuts and the VS Code defaults they replace
+    {
+        "key": "ctrl+'",
+        "command": "code-runner.run",
+        "when": "editorLangId != 'java'"
+    },
+    {
+        "key": "ctrl+'",
+        "command": "java.debug.runJavaFile",
+        "when": "editorLangId == 'java'"
+    },
+    {
+        "key": "ctrl+alt+n",
+        "command": "-code-runner.run"
+    },
+    {
+        "key": "ctrl+shift+/",
+        "command": "editor.action.blockComment",
+        "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+        "key": "alt+n",
+        "command": "workbench.action.files.newUntitledFile"
+    },
+    {
+        "key": "ctrl+n",
+        "command": "-workbench.action.files.newUntitledFile"
+    },
+    {
+        "key": "shift+alt+n",
+        "command": "workbench.action.newWindow"
+    },
+    {
+        "key": "ctrl+shift+n",
+        "command": "-workbench.action.newWindow"
+    },
+    {
+        "key": "ctrl+n",
+        "command": "explorer.newFile",
+        "when": "editorTextFocus || explorerViewletFocus"
+    },
+    {
+        "key": "ctrl+shift+n",
+        "command": "explorer.newFolder",
+        "when": "editorTextFocus || explorerViewletFocus"
+    },
+    // Unbind extension defaults that hijack Ctrl+L / Ctrl+Shift+L / Ctrl+N (keeps VS Code's own Ctrl+L = expand line selection)
+    {
+        "key": "ctrl+l",
+        "command": "-antigravity.insertSnippet"
+    },
+    {
+        "key": "ctrl+l",
+        "command": "-antigravity.insertTerminalSnippet"
+    },
+    {
+        "key": "ctrl+l",
+        "command": "-antigravity.toggleChatFocus"
+    },
+    {
+        "key": "ctrl+l",
+        "command": "-antigravity.addFileToChat"
+    },
+    {
+        "key": "ctrl+shift+l",
+        "command": "-antigravity.startNewConversation"
+    },
+    {
+        "key": "ctrl+n",
+        "command": "-chatgpt.newChat",
+        "when": "chatgpt.supportsNewChatKeyShortcut"
+    },
+    // Alt+Q = Antigravity, Alt+X = Codex, Alt+J = Claude: jump into that chat, press again to return (editor, terminal, notebook)
+    {
+        "key": "alt+q",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbReturnTo",
+                        "editor"
+                    ]
+                },
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "antigravity"
+                    ]
+                },
+                "antigravity.panel.focus",
+                {
+                    "command": "antigravity.toggleChatFocus",
+                    "args": "focus"
+                }
+            ]
+        }
+    },
+    {
+        "key": "alt+q",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbReturnTo",
+                        "terminal"
+                    ]
+                },
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "antigravity"
+                    ]
+                },
+                "antigravity.panel.focus",
+                {
+                    "command": "antigravity.toggleChatFocus",
+                    "args": "focus"
+                }
+            ]
+        },
+        "when": "terminalFocus"
+    },
+    {
+        "key": "alt+q",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "antigravity"
+                    ]
+                },
+                "antigravity.panel.focus",
+                {
+                    "command": "antigravity.toggleChatFocus",
+                    "args": "focus"
+                }
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus"
+    },
+    {
+        "key": "alt+q",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.focusActiveEditorGroup"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId') && kbChat == 'antigravity'"
+    },
+    {
+        "key": "alt+q",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.focusActiveEditorGroup"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId') && activeViewlet != 'workbench.view.extension.claude-sessions-sidebar' && activeViewlet != 'workbench.view.extension.cph-judge-view-container' && activePanel != 'workbench.view.extension.jupyter-variables'"
+    },
+    {
+        "key": "alt+q",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.terminal.focus"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId') && kbChat == 'antigravity' && kbReturnTo == 'terminal'"
+    },
+    {
+        "key": "alt+q",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.terminal.focus"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId') && activeViewlet != 'workbench.view.extension.claude-sessions-sidebar' && activeViewlet != 'workbench.view.extension.cph-judge-view-container' && activePanel != 'workbench.view.extension.jupyter-variables' && kbReturnTo == 'terminal'"
+    },
+    {
+        "key": "alt+x",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbReturnTo",
+                        "editor"
+                    ]
+                },
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "codex"
+                    ]
+                },
+                "chatgpt.sidebarSecondaryView.focus",
+                "chatgpt.openSidebar"
+            ]
+        }
+    },
+    {
+        "key": "alt+x",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbReturnTo",
+                        "terminal"
+                    ]
+                },
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "codex"
+                    ]
+                },
+                "chatgpt.sidebarSecondaryView.focus",
+                "chatgpt.openSidebar"
+            ]
+        },
+        "when": "terminalFocus"
+    },
+    {
+        "key": "alt+x",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "codex"
+                    ]
+                },
+                "chatgpt.sidebarSecondaryView.focus",
+                "chatgpt.openSidebar"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus"
+    },
+    {
+        "key": "alt+x",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.focusActiveEditorGroup"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.codexSecondaryViewContainer' && kbChat == 'codex'"
+    },
+    {
+        "key": "alt+x",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.focusActiveEditorGroup"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.codexSecondaryViewContainer' && activeViewlet != 'workbench.view.extension.claude-sessions-sidebar' && activeViewlet != 'workbench.view.extension.cph-judge-view-container' && activePanel != 'workbench.view.extension.jupyter-variables'"
+    },
+    {
+        "key": "alt+x",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.terminal.focus"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.codexSecondaryViewContainer' && kbChat == 'codex' && kbReturnTo == 'terminal'"
+    },
+    {
+        "key": "alt+x",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.terminal.focus"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.codexSecondaryViewContainer' && activeViewlet != 'workbench.view.extension.claude-sessions-sidebar' && activeViewlet != 'workbench.view.extension.cph-judge-view-container' && activePanel != 'workbench.view.extension.jupyter-variables' && kbReturnTo == 'terminal'"
+    },
+    {
+        "key": "alt+j",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbReturnTo",
+                        "editor"
+                    ]
+                },
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "claude"
+                    ]
+                },
+                "claudeVSCodeSidebarSecondary.focus",
+                "claude-vscode.focus"
+            ]
+        }
+    },
+    {
+        "key": "alt+j",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbReturnTo",
+                        "terminal"
+                    ]
+                },
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "claude"
+                    ]
+                },
+                "claudeVSCodeSidebarSecondary.focus",
+                "claude-vscode.focus"
+            ]
+        },
+        "when": "terminalFocus"
+    },
+    {
+        "key": "alt+j",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "claude"
+                    ]
+                },
+                "claudeVSCodeSidebarSecondary.focus",
+                "claude-vscode.focus"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus"
+    },
+    {
+        "key": "alt+j",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.focusActiveEditorGroup"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary' && kbChat == 'claude'"
+    },
+    {
+        "key": "alt+j",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.focusActiveEditorGroup"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary' && activeViewlet != 'workbench.view.extension.claude-sessions-sidebar' && activeViewlet != 'workbench.view.extension.cph-judge-view-container' && activePanel != 'workbench.view.extension.jupyter-variables'"
+    },
+    {
+        "key": "alt+j",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.terminal.focus"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary' && kbChat == 'claude' && kbReturnTo == 'terminal'"
+    },
+    {
+        "key": "alt+j",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.terminal.focus"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary' && activeViewlet != 'workbench.view.extension.claude-sessions-sidebar' && activeViewlet != 'workbench.view.extension.cph-judge-view-container' && activePanel != 'workbench.view.extension.jupyter-variables' && kbReturnTo == 'terminal'"
+    },
+    // Alt+A = jump into / out of whichever assistant tab is showing
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbReturnTo",
+                        "editor"
+                    ]
+                },
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "antigravity"
+                    ]
+                },
+                "antigravity.panel.focus",
+                {
+                    "command": "antigravity.toggleChatFocus",
+                    "args": "focus"
+                }
+            ]
+        },
+        "when": "auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId')"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbReturnTo",
+                        "terminal"
+                    ]
+                },
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "antigravity"
+                    ]
+                },
+                "antigravity.panel.focus",
+                {
+                    "command": "antigravity.toggleChatFocus",
+                    "args": "focus"
+                }
+            ]
+        },
+        "when": "terminalFocus && auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId')"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "antigravity"
+                    ]
+                },
+                "antigravity.panel.focus",
+                {
+                    "command": "antigravity.toggleChatFocus",
+                    "args": "focus"
+                }
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId')"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.focusActiveEditorGroup"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId') && kbChat == 'antigravity'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.focusActiveEditorGroup"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId') && activeViewlet != 'workbench.view.extension.claude-sessions-sidebar' && activeViewlet != 'workbench.view.extension.cph-judge-view-container' && activePanel != 'workbench.view.extension.jupyter-variables'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.terminal.focus"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId') && kbChat == 'antigravity' && kbReturnTo == 'terminal'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.terminal.focus"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId') && activeViewlet != 'workbench.view.extension.claude-sessions-sidebar' && activeViewlet != 'workbench.view.extension.cph-judge-view-container' && activePanel != 'workbench.view.extension.jupyter-variables' && kbReturnTo == 'terminal'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbReturnTo",
+                        "editor"
+                    ]
+                },
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "codex"
+                    ]
+                },
+                "chatgpt.sidebarSecondaryView.focus",
+                "chatgpt.openSidebar"
+            ]
+        },
+        "when": "auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.codexSecondaryViewContainer'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbReturnTo",
+                        "terminal"
+                    ]
+                },
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "codex"
+                    ]
+                },
+                "chatgpt.sidebarSecondaryView.focus",
+                "chatgpt.openSidebar"
+            ]
+        },
+        "when": "terminalFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.codexSecondaryViewContainer'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "codex"
+                    ]
+                },
+                "chatgpt.sidebarSecondaryView.focus",
+                "chatgpt.openSidebar"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.codexSecondaryViewContainer'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.focusActiveEditorGroup"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.codexSecondaryViewContainer' && kbChat == 'codex'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.focusActiveEditorGroup"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.codexSecondaryViewContainer' && activeViewlet != 'workbench.view.extension.claude-sessions-sidebar' && activeViewlet != 'workbench.view.extension.cph-judge-view-container' && activePanel != 'workbench.view.extension.jupyter-variables'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.terminal.focus"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.codexSecondaryViewContainer' && kbChat == 'codex' && kbReturnTo == 'terminal'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.terminal.focus"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.codexSecondaryViewContainer' && activeViewlet != 'workbench.view.extension.claude-sessions-sidebar' && activeViewlet != 'workbench.view.extension.cph-judge-view-container' && activePanel != 'workbench.view.extension.jupyter-variables' && kbReturnTo == 'terminal'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbReturnTo",
+                        "editor"
+                    ]
+                },
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "claude"
+                    ]
+                },
+                "claudeVSCodeSidebarSecondary.focus",
+                "claude-vscode.focus"
+            ]
+        },
+        "when": "auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbReturnTo",
+                        "terminal"
+                    ]
+                },
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "claude"
+                    ]
+                },
+                "claudeVSCodeSidebarSecondary.focus",
+                "claude-vscode.focus"
+            ]
+        },
+        "when": "terminalFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        "claude"
+                    ]
+                },
+                "claudeVSCodeSidebarSecondary.focus",
+                "claude-vscode.focus"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.focusActiveEditorGroup"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary' && kbChat == 'claude'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.focusActiveEditorGroup"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary' && activeViewlet != 'workbench.view.extension.claude-sessions-sidebar' && activeViewlet != 'workbench.view.extension.cph-judge-view-container' && activePanel != 'workbench.view.extension.jupyter-variables'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.terminal.focus"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary' && kbChat == 'claude' && kbReturnTo == 'terminal'"
+    },
+    {
+        "key": "alt+a",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                {
+                    "command": "_setContext",
+                    "args": [
+                        "kbChat",
+                        ""
+                    ]
+                },
+                "workbench.action.terminal.focus"
+            ]
+        },
+        "when": "!editorFocus && !terminalFocus && !listFocus && !inputFocus && !sideBarFocus && !panelFocus && !notebookEditorFocused && !editorAreaFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary' && activeViewlet != 'workbench.view.extension.claude-sessions-sidebar' && activeViewlet != 'workbench.view.extension.cph-judge-view-container' && activePanel != 'workbench.view.extension.jupyter-variables' && kbReturnTo == 'terminal'"
+    },
+    // Alt+M = new conversation in the showing tab
+    {
+        "key": "alt+m",
+        "command": "antigravity.startNewConversation",
+        "when": "auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId')"
+    },
+    {
+        "key": "alt+m",
+        "command": "chatgpt.newChat",
+        "when": "auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.codexSecondaryViewContainer'"
+    },
+    {
+        "key": "alt+m",
+        "command": "claude-vscode.newConversation",
+        "when": "auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary'"
+    },
+    // Alt+I = select the line and send it to the showing chat (notebook cell: Claude adds the cell; Codex cannot take cells)
+    {
+        "key": "alt+i",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                "expandLineSelection",
+                "antigravity.insertSnippet",
+                "antigravity.panel.focus",
+                {
+                    "command": "antigravity.toggleChatFocus",
+                    "args": "focus"
+                }
+            ]
+        },
+        "when": "editorTextFocus && auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId')"
+    },
+    {
+        "key": "alt+i",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                "expandLineSelection",
+                "chatgpt.addToThread",
+                "chatgpt.sidebarSecondaryView.focus"
+            ]
+        },
+        "when": "editorTextFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.codexSecondaryViewContainer' && !notebookEditorFocused"
+    },
+    {
+        "key": "alt+i",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                "expandLineSelection",
+                "claude-vscode.insertAtMention",
+                "claudeVSCodeSidebarSecondary.focus",
+                "claude-vscode.focus"
+            ]
+        },
+        "when": "editorTextFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary'"
+    },
+    {
+        "key": "alt+i",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                "claude-vscode.addCellToChat",
+                "claudeVSCodeSidebarSecondary.focus",
+                "claude-vscode.focus"
+            ]
+        },
+        "when": "editorTextFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary' && notebookEditorFocused"
+    },
+    // Alt+K = add selection (or whole file) to the showing chat; in the terminal adds output / selection (Antigravity). Codex + notebook cell: deliberately does nothing (Codex cannot take cells; this also stops Claude's built-in Alt+K firing into a hidden chat)
+    {
+        "key": "alt+k",
+        "command": "antigravity.addFileToChat",
+        "when": "editorTextFocus && auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId') && !editorHasSelection"
+    },
+    {
+        "key": "alt+k",
+        "command": "antigravity.insertSnippet",
+        "when": "editorTextFocus && auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId') && editorHasSelection"
+    },
+    {
+        "key": "alt+k",
+        "command": "chatgpt.addFileToThread",
+        "when": "editorTextFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.codexSecondaryViewContainer' && !editorHasSelection && !notebookEditorFocused"
+    },
+    {
+        "key": "alt+k",
+        "command": "chatgpt.addToThread",
+        "when": "editorTextFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.codexSecondaryViewContainer' && editorHasSelection && !notebookEditorFocused"
+    },
+    {
+        "key": "alt+k",
+        "command": "claude-vscode.insertAtMention",
+        "when": "editorTextFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary'"
+    },
+    {
+        "key": "alt+k",
+        "command": "claude-vscode.addCellToChat",
+        "when": "editorTextFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary' && notebookEditorFocused"
+    },
+    {
+        "key": "alt+k",
+        "command": "workbench.action.focusActiveEditorGroup",
+        "when": "editorTextFocus && auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.codexSecondaryViewContainer' && notebookEditorFocused"
+    },
+    {
+        "key": "alt+k",
+        "command": "antigravity.insertTerminalOutput",
+        "when": "terminalFocus && auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId') && !terminalTextSelected"
+    },
+    {
+        "key": "alt+k",
+        "command": "antigravity.insertTerminalSnippet",
+        "when": "terminalFocus && auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId') && terminalTextSelected"
+    },
+    // Alt+. = accept changes (Antigravity: chat review or in-editor bar; Claude: proposed diff). Notebooks have no key: Claude uses Enter / Esc on its prompt
+    {
+        "key": "alt+.",
+        "command": "antigravity.acceptAllChanges",
+        "when": "auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId')"
+    },
+    {
+        "key": "alt+.",
+        "command": "antigravity.prioritized.agentAcceptAllInFile",
+        "when": "antigravity.canAcceptOrRejectAllAgentEditsInFile && editorFocus"
+    },
+    {
+        "key": "alt+.",
+        "command": "claude-vscode.acceptProposedDiff",
+        "when": "claude-vscode.viewingProposedDiff"
+    },
+    // Alt+, = reject changes
+    {
+        "key": "alt+,",
+        "command": "antigravity.rejectAllChanges",
+        "when": "auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId')"
+    },
+    {
+        "key": "alt+,",
+        "command": "antigravity.prioritized.agentRejectAllInFile",
+        "when": "antigravity.canAcceptOrRejectAllAgentEditsInFile && editorFocus"
+    },
+    {
+        "key": "alt+,",
+        "command": "claude-vscode.rejectProposedDiff",
+        "when": "claude-vscode.viewingProposedDiff"
+    },
+    // Ctrl+Alt+H = conversation history / search
+    {
+        "key": "ctrl+alt+h",
+        "command": "antigravity.searchConversations",
+        "when": "auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId')"
+    },
+    {
+        "key": "ctrl+alt+h",
+        "command": "claude-vscode.sideBar.history",
+        "when": "auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary'"
+    },
+    // Ctrl+Alt+, / Ctrl+Alt+. = previous / next conversation
+    {
+        "key": "ctrl+alt+,",
+        "command": "antigravity.dynamic.conversation.selectPrevious",
+        "when": "auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId')"
+    },
+    {
+        "key": "ctrl+alt+,",
+        "command": "claude-vscode.previousSession",
+        "when": "auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary'"
+    },
+    {
+        "key": "ctrl+alt+.",
+        "command": "antigravity.dynamic.conversation.selectNext",
+        "when": "auxiliaryBarVisible && (activeAuxiliary == 'workbench.view.extension.antigravity-sidebar' || activeAuxiliary == 'antigravity.agentViewContainerId')"
+    },
+    {
+        "key": "ctrl+alt+.",
+        "command": "claude-vscode.nextSession",
+        "when": "auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary'"
+    },
+    // Rare: Ctrl+Alt+Shift+X = Codex command menu, +N = new Codex agent panel, +R = Claude review session changes
+    {
+        "key": "ctrl+alt+shift+x",
+        "command": "chatgpt.openCommandMenu"
+    },
+    {
+        "key": "ctrl+alt+shift+n",
+        "command": "chatgpt.newCodexPanel"
+    },
+    {
+        "key": "ctrl+alt+shift+r",
+        "command": "claude-vscode.reviewSessionChanges"
+    },
+    // CPH test runner (Alt+B) and Claude legacy mention key removal
+    {
+        "key": "ctrl+alt+b",
+        "command": "-cph.runTestCases"
+    },
+    {
+        "key": "alt+b",
+        "command": "cph.runTestCases",
+        "when": "!terminalFocus"
+    },
+    {
+        "key": "ctrl+alt+k",
+        "command": "-claude-code.insertAtMentioned",
+        "when": "editorTextFocus"
+    },
+    // Code Runner stop moved off Ctrl+Alt+M to Alt+Shift+M (also sends Ctrl+C); Ctrl+Alt+M = Antigravity inline comment
+    {
+        "key": "ctrl+alt+m",
+        "command": "-code-runner.stop"
+    },
+    {
+        "key": "alt+shift+m",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                "code-runner.stop",
+                {
+                    "command": "workbench.action.terminal.sendSequence",
+                    "args": {
+                        "text": "\u0003"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "key": "ctrl+alt+m",
+        "command": "antigravity.commentForSelection",
+        "when": "editorHasSelection"
+    },
+    // Remove VS Code's own 'Open Chat' default on Ctrl+Alt+I
+    {
+        "key": "ctrl+alt+i",
+        "command": "-workbench.action.chat.open"
+    }
+]
