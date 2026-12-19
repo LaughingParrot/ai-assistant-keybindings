@@ -1,51 +1,6 @@
-// Generated keymap. Same file is used by VS Code and the Antigravity IDE.
+// Core keymap for Antigravity, Claude Code and Codex. Identical in VS Code and the Antigravity IDE.
+// Personal shortcuts live in keybindings.personal.json (optional).
 [
-    // Your own shortcuts and the VS Code defaults they replace
-    {
-        "key": "ctrl+'",
-        "command": "code-runner.run",
-        "when": "editorLangId != 'java'"
-    },
-    {
-        "key": "ctrl+'",
-        "command": "java.debug.runJavaFile",
-        "when": "editorLangId == 'java'"
-    },
-    {
-        "key": "ctrl+alt+n",
-        "command": "-code-runner.run"
-    },
-    {
-        "key": "ctrl+shift+/",
-        "command": "editor.action.blockComment",
-        "when": "editorTextFocus && !editorReadonly"
-    },
-    {
-        "key": "alt+n",
-        "command": "workbench.action.files.newUntitledFile"
-    },
-    {
-        "key": "ctrl+n",
-        "command": "-workbench.action.files.newUntitledFile"
-    },
-    {
-        "key": "shift+alt+n",
-        "command": "workbench.action.newWindow"
-    },
-    {
-        "key": "ctrl+shift+n",
-        "command": "-workbench.action.newWindow"
-    },
-    {
-        "key": "ctrl+n",
-        "command": "explorer.newFile",
-        "when": "editorTextFocus || explorerViewletFocus"
-    },
-    {
-        "key": "ctrl+shift+n",
-        "command": "explorer.newFolder",
-        "when": "editorTextFocus || explorerViewletFocus"
-    },
     // Unbind extension defaults that hijack Ctrl+L / Ctrl+Shift+L / Ctrl+N (keeps VS Code's own Ctrl+L = expand line selection)
     {
         "key": "ctrl+l",
@@ -1098,16 +1053,6 @@
         "key": "ctrl+alt+shift+r",
         "command": "claude-vscode.reviewSessionChanges"
     },
-    // CPH test runner (Alt+B) and Claude legacy mention key removal
-    {
-        "key": "ctrl+alt+b",
-        "command": "-cph.runTestCases"
-    },
-    {
-        "key": "alt+b",
-        "command": "cph.runTestCases",
-        "when": "!terminalFocus"
-    },
     {
         "key": "ctrl+alt+k",
         "command": "-claude-code.insertAtMentioned",
@@ -1117,21 +1062,6 @@
     {
         "key": "ctrl+alt+m",
         "command": "-code-runner.stop"
-    },
-    {
-        "key": "alt+shift+m",
-        "command": "runCommands",
-        "args": {
-            "commands": [
-                "code-runner.stop",
-                {
-                    "command": "workbench.action.terminal.sendSequence",
-                    "args": {
-                        "text": "\u0003"
-                    }
-                }
-            ]
-        }
     },
     {
         "key": "ctrl+alt+m",

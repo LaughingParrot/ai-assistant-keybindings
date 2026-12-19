@@ -69,11 +69,11 @@ Codex has no accept, reject, history or previous/next command, so those keys do 
 
 ## Install
 
-1. Run `install.ps1` (backs up your current `keybindings.json`, then installs this one into both apps), or copy `keybindings.json` over yours by hand.
+1. Run `.\install.ps1` (backs up your current `keybindings.json`, then installs the core keymap into both apps), or copy `keybindings.json` over yours by hand.
 2. Merge `settings-snippet.json` into `settings.json` in each app. This is needed for the keys to work while the terminal has focus.
 3. Reload the window.
 
-Check the first section of `keybindings.json`: it holds personal shortcuts from the original author (Code Runner, new file, block comment, a CPH test runner on `Alt+B`). Delete whatever you don't want.
+`keybindings.json` is the core keymap (83 entries). The original author's own shortcuts are kept apart in `keybindings.personal.json` (Code Runner, new file/folder, block comment, a CPH test runner on `Alt+B`, Code Runner stop on `Alt+Shift+M`). They are optional: run `.\install.ps1 -IncludePersonal` to install both files merged, or copy entries from the personal file that you want.
 
 ## Differences between the two apps
 

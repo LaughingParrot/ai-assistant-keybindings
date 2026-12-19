@@ -1,0 +1,74 @@
+// Optional personal shortcuts of the original author. Install together with keybindings.json or leave out.
+[
+    // Your own shortcuts and the VS Code defaults they replace
+    {
+        "key": "ctrl+'",
+        "command": "code-runner.run",
+        "when": "editorLangId != 'java'"
+    },
+    {
+        "key": "ctrl+'",
+        "command": "java.debug.runJavaFile",
+        "when": "editorLangId == 'java'"
+    },
+    {
+        "key": "ctrl+alt+n",
+        "command": "-code-runner.run"
+    },
+    {
+        "key": "ctrl+shift+/",
+        "command": "editor.action.blockComment",
+        "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+        "key": "alt+n",
+        "command": "workbench.action.files.newUntitledFile"
+    },
+    {
+        "key": "ctrl+n",
+        "command": "-workbench.action.files.newUntitledFile"
+    },
+    {
+        "key": "shift+alt+n",
+        "command": "workbench.action.newWindow"
+    },
+    {
+        "key": "ctrl+shift+n",
+        "command": "-workbench.action.newWindow"
+    },
+    {
+        "key": "ctrl+n",
+        "command": "explorer.newFile",
+        "when": "editorTextFocus || explorerViewletFocus"
+    },
+    {
+        "key": "ctrl+shift+n",
+        "command": "explorer.newFolder",
+        "when": "editorTextFocus || explorerViewletFocus"
+    },
+    // CPH test runner (Alt+B) and Claude legacy mention key removal
+    {
+        "key": "ctrl+alt+b",
+        "command": "-cph.runTestCases"
+    },
+    {
+        "key": "alt+b",
+        "command": "cph.runTestCases",
+        "when": "!terminalFocus"
+    },
+    {
+        "key": "alt+shift+m",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                "code-runner.stop",
+                {
+                    "command": "workbench.action.terminal.sendSequence",
+                    "args": {
+                        "text": "\u0003"
+                    }
+                }
+            ]
+        }
+    }
+]
